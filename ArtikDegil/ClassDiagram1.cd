@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ArtikDegil.GidaIlani" BaseTypeListCollapsed="true">
+    <Position X="17" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAiAAAAQABAACAEAAAAAAAIAAAAAgAAAAIAAAAAAAA=</HashCode>
+      <FileName>GidaIlani.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="ArtikDegil.Gonullu">
+    <Position X="11.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Gonullu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ArtikDegil.Isletme">
+    <Position X="7.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAgAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Isletme.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ArtikDegil.KullaniciBase">
+    <Position X="9.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAgAAAAAAAAAAAAAAAAAECAAABAAAAAAAAAAAAAI=</HashCode>
+      <FileName>KullaniciBase.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ArtikDegil.Program">
+    <Position X="19" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ArtikDegil.VeriYoneticisi">
+    <Position X="14.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAgEAgAAAAAAAEAAAAA=</HashCode>
+      <FileName>VeriYoneticisi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="ArtikDegil.IRezerveEdilebilir">
+    <Position X="15" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IRezerveEdilebilir.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
